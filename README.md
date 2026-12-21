@@ -1,6 +1,6 @@
 # Complete Classification of Shtawzen's MA-Group $`F_G`$ for Abelian Groups
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20180-purple)](https://github.com/Okidoki9903/unsolved-science)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5007](https://img.shields.io/badge/unsolved--science-PR%20%235007-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5007)
 
 This directory contains a complete mathematical resolution and standalone, zero-import Lean 4 (`v4.36.0`) formalization of **Open Problem 2** from:
 
