@@ -1,0 +1,28 @@
+{
+  "title": "Complete Classification of Shtawzen's MA-Group for Arbitrary Abelian Groups (Lean 4)",
+  "description": "<p>This work completely resolves Open Problem 2 (Section 3, p. 34) of Oliver V. Shtawzen, <em>On A Novel Group Derived From a Generalization of Integer Exponents and Open Problems</em>, <em>Galoitica: Journal of Mathematical Structures and Applications</em> 1(1), pp. 12–35 (2022), DOI <code>10.54216/gjmsa.010102</code>. For an additive abelian group G, the MA-group F_G consists of all power maps φ : G → G with φ(−x) = −φ(x) and φ(f(x)) = f(φ(x)) for all f ∈ Aut(G); Open Problem 2 asks to describe F_G for any abelian group G.</p><p>We prove four classification theorems for arbitrary abelian groups (finite or infinite). First, a universal orbit-stabilizer decomposition gives F_G ≅ ∏_(ω ∈ G/Aut(G)) G^(Stab(x_ω)) as abelian groups and ℤ-modules, independent of orbit representatives (<code>maGroup_iso_prodFixed</code>). Second, a Hom-orthogonal product theorem gives F_(A × B) ≅ F_A^(|B/Aut(B)|) × F_B^(|A/Aut(A)|) when Hom(A, B) = Hom(B, A) = 0, reducing finite abelian groups to finite abelian p-groups (<code>maGroup_coprime_prod_iso</code>). Third, for every finite abelian p-group P of exponent p^E and x ∈ P, P^(Stab(x)) = ⟨x⟩ + P^(Aut(P)) (<code>finite_pgroup_stabFixed_unified</code>), where P^(Aut(P)) is 0 unless p = 2 and |2^(E−1)P| = 2 (in which case it is ℤ/2ℤ). Fourth, for all n ≥ 1, F_(ℤⁿ) ≅ ℤ^(ℕ&gt;0) (<code>maGroup_freeAbelian_iso</code>). We also correct two errors on p. 33 of Shtawzen (2022): F_(ℤ₂) ≅ ℤ₂ × ℤ₂ (order 4, not 2) and F_(ℤ₆) ≅ ℤ₂⁴ × ℤ₃² (order 144, not 6).</p><p>Verified in <code>ShtawzenMAGroupAbelian.lean</code> (2,892 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file with zero custom axioms, paired with <code>verify_all.py</code>. GitHub: https://github.com/sntntHb/shtawzen-ma-group-abelian-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "abelian groups",
+    "MA-group",
+    "automorphism groups",
+    "finite abelian p-groups",
+    "free abelian groups",
+    "group theory"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.54216/gjmsa.010102",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

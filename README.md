@@ -1,6 +1,6 @@
 # Complete Classification of Shtawzen's MA-Group $`F_G`$ for Abelian Groups
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5007](https://img.shields.io/badge/unsolved--science-PR%20%235007-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5007)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5007](https://img.shields.io/badge/unsolved--science-PR%20%235007-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5007) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25543279.svg)](https://doi.org/10.5281/zenodo.25543279)
 
 This directory contains a complete mathematical resolution and standalone, zero-import Lean 4 (`v4.36.0`) formalization of **Open Problem 2** from:
 
@@ -63,3 +63,9 @@ python verify_all.py
 ```
 
 Expected final line: `ALL CHECKS PASSED`.
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25543279](https://doi.org/10.5281/zenodo.25543279)
+- **Concept DOI (all versions):** [10.5281/zenodo.25543278](https://doi.org/10.5281/zenodo.25543278)
+- **Zenodo Record:** https://zenodo.org/record/25543279
